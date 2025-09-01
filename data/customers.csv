@@ -1,0 +1,201 @@
+CustomerID,Tenure,MonthlyCharges,TotalCharges,InternetService,Contract,PaymentMethod,Churn
+1,39,25,799,DSL,Two year,Credit card,1
+2,52,47,1239,DSL,One year,Electronic check,1
+3,29,47,290,None,One year,Electronic check,1
+4,15,63,2400,DSL,One year,Electronic check,0
+5,43,103,1080,None,One year,Electronic check,0
+6,8,49,3075,DSL,One year,Credit card,1
+7,21,81,1284,DSL,Two year,Electronic check,1
+8,39,94,3427,Fiber,Two year,Bank transfer,0
+9,58,111,3494,Fiber,One year,Bank transfer,1
+10,19,108,227,None,Month-to-month,Electronic check,1
+11,23,81,2165,Fiber,One year,Electronic check,0
+12,11,116,1916,None,Month-to-month,Bank transfer,0
+13,11,20,669,Fiber,One year,Bank transfer,0
+14,24,46,1995,DSL,One year,Credit card,0
+15,53,81,2833,None,Two year,Bank transfer,0
+16,36,96,3963,None,Month-to-month,Bank transfer,1
+17,40,22,4821,DSL,Month-to-month,Electronic check,0
+18,24,89,4114,None,Two year,Bank transfer,0
+19,3,91,3001,None,Two year,Credit card,0
+20,22,46,1786,Fiber,Two year,Bank transfer,0
+21,53,28,3109,None,Two year,Electronic check,1
+22,2,81,254,DSL,Month-to-month,Electronic check,0
+23,24,56,2637,Fiber,Month-to-month,Bank transfer,0
+24,44,116,1509,Fiber,One year,Electronic check,1
+25,30,70,4157,DSL,One year,Credit card,0
+26,38,63,884,DSL,Two year,Credit card,0
+27,2,43,3275,Fiber,Two year,Bank transfer,0
+28,21,98,4441,None,Two year,Bank transfer,0
+29,33,78,2906,Fiber,One year,Bank transfer,0
+30,12,51,637,DSL,One year,Electronic check,0
+31,58,115,1941,Fiber,One year,Credit card,0
+32,22,107,2555,DSL,One year,Credit card,1
+33,44,71,624,Fiber,One year,Electronic check,0
+34,25,81,3050,None,One year,Credit card,0
+35,49,77,4231,Fiber,One year,Bank transfer,0
+36,27,71,4880,Fiber,Two year,Bank transfer,0
+37,59,31,4215,DSL,Two year,Bank transfer,0
+38,42,58,2468,DSL,Two year,Credit card,0
+39,28,21,3947,DSL,Two year,Bank transfer,1
+40,16,22,4595,Fiber,One year,Electronic check,0
+41,15,75,2801,None,Month-to-month,Electronic check,0
+42,47,100,1071,DSL,One year,Credit card,0
+43,51,78,1266,DSL,Month-to-month,Electronic check,1
+44,44,21,2874,Fiber,Two year,Electronic check,0
+45,55,21,2082,DSL,One year,Credit card,0
+46,52,111,953,None,Two year,Bank transfer,0
+47,57,73,4246,None,One year,Bank transfer,1
+48,3,106,3836,DSL,Two year,Bank transfer,0
+49,37,115,3869,DSL,Month-to-month,Credit card,1
+50,51,116,674,Fiber,Month-to-month,Electronic check,0
+51,7,20,3361,None,Month-to-month,Bank transfer,0
+52,21,38,1248,None,One year,Bank transfer,0
+53,9,21,1815,DSL,Month-to-month,Credit card,0
+54,39,72,4877,Fiber,One year,Bank transfer,0
+55,18,63,3954,None,Month-to-month,Credit card,0
+56,4,109,2591,None,Month-to-month,Electronic check,1
+57,25,51,2760,Fiber,One year,Credit card,0
+58,14,89,3224,Fiber,One year,Credit card,0
+59,50,51,3151,None,Month-to-month,Credit card,0
+60,58,87,104,None,One year,Credit card,0
+61,9,74,4969,Fiber,Month-to-month,Electronic check,0
+62,26,94,976,None,One year,Electronic check,0
+63,53,75,1091,DSL,Two year,Bank transfer,0
+64,2,36,4242,DSL,Two year,Electronic check,1
+65,20,57,4464,Fiber,Two year,Electronic check,1
+66,28,43,4565,Fiber,Two year,Bank transfer,0
+67,47,88,735,Fiber,Two year,Electronic check,0
+68,7,117,1793,DSL,Month-to-month,Credit card,0
+69,44,89,1782,None,Two year,Credit card,0
+70,8,105,4852,DSL,Two year,Bank transfer,0
+71,47,30,219,None,Two year,Bank transfer,0
+72,35,35,930,DSL,Two year,Bank transfer,1
+73,14,116,3775,None,One year,Credit card,0
+74,17,92,1469,DSL,Month-to-month,Electronic check,0
+75,36,78,840,Fiber,Two year,Credit card,0
+76,50,89,216,DSL,Two year,Bank transfer,0
+77,40,99,2938,None,Two year,Electronic check,0
+78,4,112,1250,DSL,Month-to-month,Electronic check,0
+79,2,22,2031,DSL,One year,Credit card,0
+80,6,39,1112,DSL,Month-to-month,Bank transfer,1
+81,54,78,1764,Fiber,One year,Credit card,0
+82,42,55,1181,DSL,Two year,Electronic check,0
+83,4,38,4829,Fiber,Two year,Credit card,0
+84,54,109,612,Fiber,Month-to-month,Credit card,0
+85,29,86,2949,DSL,Month-to-month,Bank transfer,0
+86,18,38,659,DSL,One year,Bank transfer,1
+87,26,39,3772,DSL,One year,Electronic check,1
+88,44,115,4683,None,Month-to-month,Credit card,1
+89,34,90,3443,DSL,One year,Credit card,0
+90,10,71,4170,Fiber,Month-to-month,Credit card,0
+91,36,52,4899,DSL,One year,Electronic check,0
+92,14,59,1570,None,Month-to-month,Electronic check,0
+93,31,58,680,DSL,Month-to-month,Bank transfer,1
+94,48,101,2394,None,Month-to-month,Bank transfer,0
+95,15,20,3247,None,One year,Bank transfer,0
+96,8,30,4349,DSL,One year,Credit card,0
+97,14,111,1779,Fiber,One year,Credit card,0
+98,23,76,3606,None,Month-to-month,Bank transfer,0
+99,57,108,2844,DSL,One year,Credit card,0
+100,40,69,3456,DSL,One year,Bank transfer,0
+101,21,42,4145,Fiber,Month-to-month,Electronic check,1
+102,16,50,1343,None,Two year,Bank transfer,1
+103,45,113,3218,None,Month-to-month,Electronic check,0
+104,18,61,2241,DSL,One year,Credit card,0
+105,47,118,3159,DSL,Month-to-month,Bank transfer,0
+106,53,26,4648,Fiber,Two year,Credit card,0
+107,24,35,3059,Fiber,Month-to-month,Electronic check,0
+108,26,109,2365,None,One year,Electronic check,0
+109,25,79,2579,None,Two year,Electronic check,0
+110,45,21,4746,DSL,One year,Credit card,0
+111,41,20,1735,None,Two year,Credit card,0
+112,29,67,1857,Fiber,Two year,Credit card,0
+113,15,31,4552,Fiber,Month-to-month,Credit card,1
+114,45,88,2170,DSL,Month-to-month,Electronic check,1
+115,1,56,2949,Fiber,One year,Electronic check,0
+116,25,51,3351,Fiber,Month-to-month,Bank transfer,1
+117,7,28,3830,Fiber,Month-to-month,Bank transfer,0
+118,9,118,2589,Fiber,Two year,Credit card,1
+119,24,38,1731,DSL,Month-to-month,Electronic check,1
+120,1,67,2916,DSL,Two year,Electronic check,0
+121,44,99,1115,None,Two year,Electronic check,0
+122,8,22,1448,Fiber,Two year,Bank transfer,0
+123,24,39,4711,None,One year,Bank transfer,0
+124,11,43,3187,DSL,One year,Electronic check,0
+125,51,73,2939,DSL,One year,Electronic check,0
+126,17,52,435,DSL,Two year,Electronic check,0
+127,8,43,4692,DSL,One year,Bank transfer,1
+128,35,94,995,DSL,One year,Electronic check,1
+129,35,91,3646,DSL,Month-to-month,Electronic check,0
+130,33,55,951,DSL,One year,Credit card,0
+131,59,57,1787,Fiber,One year,Credit card,0
+132,5,103,2031,None,Two year,Bank transfer,0
+133,42,118,3846,DSL,Two year,Electronic check,1
+134,39,108,2527,Fiber,Two year,Electronic check,0
+135,58,118,1668,Fiber,Two year,Credit card,0
+136,41,44,4100,None,Two year,Bank transfer,0
+137,28,112,2838,DSL,Two year,Credit card,0
+138,7,37,3598,None,One year,Credit card,0
+139,9,101,4013,DSL,Two year,Credit card,1
+140,8,85,1166,Fiber,Two year,Credit card,0
+141,12,73,4480,Fiber,Month-to-month,Electronic check,0
+142,34,54,2544,Fiber,One year,Electronic check,0
+143,33,99,4207,Fiber,One year,Credit card,1
+144,48,80,3473,None,One year,Bank transfer,1
+145,55,60,4069,DSL,Two year,Bank transfer,0
+146,23,119,2646,DSL,Two year,Bank transfer,0
+147,24,52,853,None,Two year,Bank transfer,0
+148,37,87,2182,DSL,Month-to-month,Credit card,0
+149,35,52,2874,Fiber,Two year,Electronic check,1
+150,44,33,2996,DSL,Month-to-month,Bank transfer,0
+151,40,40,4285,Fiber,One year,Credit card,0
+152,22,67,875,None,Two year,Bank transfer,0
+153,27,39,1725,DSL,Month-to-month,Bank transfer,0
+154,35,27,3169,None,Month-to-month,Credit card,0
+155,1,26,517,DSL,Two year,Electronic check,1
+156,35,86,214,Fiber,One year,Electronic check,0
+157,37,36,716,None,One year,Credit card,0
+158,47,52,4074,DSL,One year,Electronic check,0
+159,14,67,3367,Fiber,Month-to-month,Credit card,0
+160,3,95,925,None,Month-to-month,Credit card,0
+161,1,78,1616,None,Month-to-month,Credit card,0
+162,5,105,3246,DSL,Month-to-month,Electronic check,1
+163,26,41,512,DSL,One year,Credit card,0
+164,55,49,828,DSL,Two year,Bank transfer,0
+165,14,57,3448,Fiber,Month-to-month,Electronic check,0
+166,39,70,2908,DSL,Month-to-month,Electronic check,0
+167,27,73,775,None,One year,Electronic check,1
+168,9,27,3565,None,Two year,Electronic check,1
+169,15,46,2604,DSL,Two year,Bank transfer,0
+170,15,46,3067,DSL,One year,Electronic check,0
+171,26,117,2886,None,One year,Electronic check,0
+172,42,40,1222,Fiber,Two year,Credit card,0
+173,13,49,4179,DSL,Month-to-month,Electronic check,0
+174,51,116,1671,DSL,Two year,Bank transfer,0
+175,32,47,2243,None,One year,Bank transfer,0
+176,39,83,1787,DSL,Month-to-month,Bank transfer,0
+177,49,116,4232,Fiber,Month-to-month,Bank transfer,1
+178,52,88,3951,None,One year,Electronic check,0
+179,32,80,3540,DSL,One year,Electronic check,0
+180,4,67,3866,None,One year,Bank transfer,1
+181,30,38,2426,DSL,Two year,Bank transfer,0
+182,37,23,3014,DSL,Two year,Electronic check,0
+183,23,54,4052,DSL,Month-to-month,Bank transfer,0
+184,39,83,695,Fiber,One year,Credit card,0
+185,45,68,828,Fiber,Month-to-month,Bank transfer,1
+186,15,36,1465,None,Month-to-month,Bank transfer,1
+187,43,63,4592,DSL,Month-to-month,Credit card,0
+188,29,111,798,DSL,Month-to-month,Credit card,0
+189,36,49,495,Fiber,One year,Electronic check,0
+190,13,112,4271,DSL,Month-to-month,Electronic check,0
+191,32,65,4460,Fiber,One year,Credit card,0
+192,7,25,2602,DSL,One year,Credit card,1
+193,59,118,1919,None,Two year,Electronic check,0
+194,51,56,817,DSL,One year,Bank transfer,1
+195,22,43,2882,DSL,Two year,Credit card,0
+196,28,112,3677,Fiber,One year,Electronic check,0
+197,2,65,243,DSL,One year,Bank transfer,0
+198,42,72,3240,DSL,One year,Credit card,1
+199,45,114,4591,Fiber,Two year,Bank transfer,1
+200,57,118,3038,None,Two year,Electronic check,1
